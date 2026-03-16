@@ -201,7 +201,38 @@ cython_debug/
 .cursorignore
 .cursorindexingignore
 
+# dbt credentials
+profiles.yml
+
+# dbt build artifacts
+target/
+dbt_packages/
+
+# python env
+venv/
+.env/
+__pycache__/
+*.pyc
+
 # Marimo
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Environnement virtuel
+my-dbt-env/
+
+# Fichiers de logs générés par DBT
+logs/
+
+# Fichiers de cache
+dbt_modules/
+dbt_packages/
+__pycache__/
+
+# Fichiers personnels
+*.pyc
+*.ipynb_checkpoints/
+
+# Configuration locale de DBT (ne jamais versionner vos mots de passe)
+~/.dbt/
