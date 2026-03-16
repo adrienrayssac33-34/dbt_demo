@@ -2,3 +2,9 @@
 target/
 dbt_packages/
 logs/
+
+# python env
+venv/
+env/
+my_dbt_env/
+
